@@ -1,0 +1,22 @@
+                            {{!--<div class="col-md-12">
+                                <label for="list_info">Banniere de l'évenement (1200 X 400)</label>
+                                <div class="form-group">
+                                    <div class="photo-upload">
+                                        <div class="form-group">
+                                            <div class="add-listing__input-file-box">
+                                                <input class="add-listing__input-file" type="file" name="image" id="file" required>
+                                                <div class="add-listing__input-file-wrap">
+                                                    <i class="ion-ios-cloud-upload"></i>
+                                                    <p>Cliquer pour ajouter une image</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <input type="submit"  class="btn v8 mar-top-15" value="Engeristrer">
+                                    </div>
+                                </div>
+                            </div>--}}
+
+
+
+
+                            <td style="width: 100px; padding: 10px; color:#000;"><img src="assets/images/logo.png" width="200"></td> 
